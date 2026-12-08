@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini POS - Kasir Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Mini POS</h1>
+            <p>Aplikasi Kasir Kantin & Toko Kampus</p>
+        </div>
+        <span class="status">● Sistem Kasir Aktif</span>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Input Barang</h2>
+            <p class="description">Masukkan informasi barang yang akan dibeli.</p>
+
+            <form id="formBarang" novalidate>
+                <div class="form-group">
+                    <label for="namaBarang">Nama Barang</label>
+                    <input type="text" id="namaBarang" placeholder="Contoh: Buku Tulis">
+                    <small class="error" id="errorNama"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="hargaBarang">Harga Satuan (Rp)</label>
+                    <input type="number" id="hargaBarang" placeholder="Contoh: 10000">
+                    <small class="error" id="errorHarga"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="qtyBarang">Jumlah / Qty</label>
+                    <input type="number" id="qtyBarang" placeholder="Contoh: 2">
+                    <small class="error" id="errorQty"></small>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    + Tambahkan ke Keranjang
+                </button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="section-heading">
+                <div>
+                    <h2>Keranjang Belanja</h2>
+                    <p class="description">Daftar barang yang dibeli.</p>
+                </div>
+                <span class="item-count" id="jumlahItem">0 Item</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Barang</th>
+                            <th>Harga</th>
+                            <th>Qty</th>
+                            <th>Subtotal</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelKeranjang">
+                        <tr>
+                            <td colspan="6" class="empty">
+                                Belum ada barang di keranjang.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card payment-card">
+            <h2>Ringkasan Pembayaran</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <strong id="subtotal">Rp0</strong>
+            </div>
+
+            <div class="summary-row">
+                <span>Diskon (10%)</span>
+                <strong class="discount" id="diskon">- Rp0</strong>
+            </div>
+
+            <div class="summary-row total-row">
+                <span>Total Akhir</span>
+                <strong id="totalAkhir">Rp0</strong>
+            </div>
+
+            <div class="form-group payment-input">
+                <label for="uangBayar">Uang Bayar (Rp)</label>
+                <input type="number" id="uangBayar" placeholder="Masukkan uang pembayaran">
+            </div>
+
+            <div class="change-box">
+                <span id="labelKembalian">Kembalian</span>
+                <strong id="kembalian">Rp0</strong>
+                <small id="statusPembayaran">Silakan masukkan uang pembayaran.</small>
+            </div>
+
+            <button type="button" id="btnTransaksiBaru" class="btn-danger">
+                Transaksi Baru / Reset
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Mini POS &copy; 2026 | Praktikum Pemrograman Web ITERA</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

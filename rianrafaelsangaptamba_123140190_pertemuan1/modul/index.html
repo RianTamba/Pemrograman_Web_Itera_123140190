@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum JavaScript Dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Praktikum JavaScript Dasar</h1>
+        <p>Latihan dasar pemrograman web menggunakan JavaScript</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>1. Variabel dan Kondisional</h2>
+            <p>Contoh penggunaan variabel, if-else, dan switch-case.</p>
+            <button id="btnKondisi">Jalankan Contoh</button>
+            <div id="hasilKondisi" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>2. Loop dan Fungsi</h2>
+            <p>Contoh perulangan dan perhitungan menggunakan fungsi.</p>
+            <button id="btnLoop">Tampilkan Daftar Nilai</button>
+            <div id="hasilLoop" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>3. Kalkulator Sederhana</h2>
+            <input type="number" id="angka1" placeholder="Angka pertama">
+            <input type="number" id="angka2" placeholder="Angka kedua">
+
+            <div class="button-group">
+                <button data-operasi="tambah">+</button>
+                <button data-operasi="kurang">-</button>
+                <button data-operasi="kali">×</button>
+                <button data-operasi="bagi">÷</button>
+            </div>
+
+            <div id="hasilKalkulator" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>4. Array dan Object</h2>
+            <p>Contoh pengelolaan data menggunakan array dan object.</p>
+            <button id="btnArray">Tampilkan Data</button>
+            <div id="hasilArray" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>5. Manipulasi DOM</h2>
+            <p>Menambahkan dan menghapus elemen HTML menggunakan JavaScript.</p>
+            <button id="btnTambah">Tambah Item</button>
+            <button id="btnHapus" class="danger">Hapus Item</button>
+            <div id="hasilDOM" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>6. Fetch API</h2>
+            <p>Mengambil data dari API menggunakan async/await.</p>
+            <button id="btnFetch">Ambil Data</button>
+            <div id="hasilAPI" class="hasil"></div>
+        </section>
+
+        <section class="card">
+            <h2>7. Validasi Form dan LocalStorage</h2>
+            <p>Latihan menyimpan data menggunakan LocalStorage.</p>
+
+            <input type="text" id="namaTugas" placeholder="Masukkan nama tugas">
+            <button id="btnSimpan">Simpan Tugas</button>
+
+            <p id="pesanValidasi" class="error"></p>
+            <ul id="daftarTugas"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Praktikum JavaScript Dasar - Pemrograman Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
